@@ -1,8 +1,8 @@
-# SheShield — System Architecture
+# SafeBand — System Architecture
 
 ## Overview
 
-SheShield is a smart wearable safety system comprising a **hardware bracelet** (ESP32-based) and a **Flutter mobile app**. When an emergency is detected — via button press, shake gesture, or voice keywords — the system triggers multi-channel SOS alerts including SMS, live location sharing, push notifications, and audio/video recording.
+SafeBand is a smart wearable safety system comprising a **hardware bracelet** (ESP32-based) and a **Flutter mobile app**. When an emergency is detected — via button press, shake gesture, or voice keywords — the system triggers multi-channel SOS alerts including SMS, live location sharing, push notifications, and audio/video recording.
 
 ---
 
